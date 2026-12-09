@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | SSGMCE Event Management Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-area">
+                <img src="images/logo.svg" alt="SSGMCE College Logo">
+                <div class="college-title">
+                    <h1>Shri Sant Gajanan Maharaj College of Engineering</h1>
+                    <p>Shegaon, Maharashtra | Campus Event Management Portal</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="event-details.html">Event Details</a></li>
+                    <li><a href="registration.html" class="active">Registration</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div>
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Student Event Registration</h2>
+                <p class="section-subtitle">Fill out the form below to register for upcoming SSGMCE college events.</p>
+
+                <div class="form-container">
+                    <p class="sample-note">
+                        <strong>Note:</strong> This is a static HTML5 frontend prototype for college practical demonstration. No data is stored on a server.
+                    </p>
+
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="fullname">Full Name *</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="rollno">College Roll Number *</label>
+                            <input type="text" id="rollno" name="rollno" placeholder="e.g., 1N-50" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="student@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mobile">Mobile Number *</label>
+                            <input type="tel" id="mobile" name="mobile" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="department">Department *</label>
+                            <select id="department" name="department" required>
+                                <option value="">-- Select Your Department --</option>
+                                <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+                                <option value="IT">Information Technology (IT)</option>
+                                <option value="EXTC">Electronics &amp; Telecommunication (EXTC)</option>
+                                <option value="EE">Electrical Engineering (EE)</option>
+                                <option value="MECH">Mechanical Engineering (MECH)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Year of Study *</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="year" value="1st Year" required> 1st Year</label>
+                                <label><input type="radio" name="year" value="2nd Year"> 2nd Year</label>
+                                <label><input type="radio" name="year" value="3rd Year"> 3rd Year</label>
+                                <label><input type="radio" name="year" value="4th Year"> 4th Year</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="event">Select Event *</label>
+                            <select id="event" name="event" required>
+                                <option value="">-- Choose an Event --</option>
+                                <option value="Technical Fest">Technical Fest</option>
+                                <option value="Annual Cultural Fest">Annual Cultural Fest</option>
+                                <option value="Sports Day">Sports Day</option>
+                                <option value="Coding Competition">Coding Competition</option>
+                                <option value="Robotics Workshop">Robotics Workshop</option>
+                                <option value="Freshers Party">Freshers Party</option>
+                            </select>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="submit" class="btn">Submit Registration</button>
+                            <button type="reset" class="btn btn-secondary" style="margin-left: 10px;">Reset Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h4>Shri Sant Gajanan Maharaj College of Engineering (SSGMCE)</h4>
+            <p>Made by Piyush Neema (1N50) and Siddhant Hend (1N61)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
